@@ -1,2 +1,30 @@
+# Dependencies
 node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
 .DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+
+# Private assets
+assets/Sean_Baylon_ATS_Resume.pdf
+assets/sk-cert.jpg
+
+# Note: dist/ is kept tracked so static hosts (e.g. GitHub Pages) work out of the box.
+# Uncomment the line below if you prefer to generate dist/output.css during CI/deploy:
+# dist/
