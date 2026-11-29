@@ -7,8 +7,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const mobileMenu = document.getElementById("mobile-menu");
   const copyEmailBtn = document.getElementById("copy-email-btn");
   const copyEmailLabel = document.getElementById("copy-email-label");
-  const contactForm = document.getElementById("contact-form");
-  const formStatus = document.getElementById("form-status");
   const yearEl = document.getElementById("year");
 
   // 1. Dynamic Footer Year
@@ -110,22 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 5. Contact Form Submission
-  if (contactForm && formStatus) {
-    contactForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const data = new FormData(contactForm);
-      const name = String(data.get("name") || "").trim();
-
-      formStatus.textContent = name
-        ? `Thanks, ${name}! Your message has been sent.`
-        : "Thanks! Your message has been sent.";
-      formStatus.classList.remove("hidden");
-      contactForm.reset();
-    });
-  }
-
-  // 6. Certificate Image Lightbox Modal
+  // 5. Certificate Image Lightbox Modal
   const certModal = document.getElementById("cert-modal");
   const certModalTitle = document.getElementById("cert-modal-title");
   const certModalIssuer = document.getElementById("cert-modal-issuer");

@@ -474,146 +474,81 @@
         </div>
       </section>
 
-      <!-- Let's connect! Section (textured background) -->
-      <section id="contact" class="textured-section section-divider w-full py-14 sm:py-20 lg:py-24">
-        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
-          <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
-          <!-- Left Intro & Links -->
-          <div class="lg:col-span-5">
-            <h2 class="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-white">Let's connect!</h2>
-            <p class="mt-3 text-sm leading-relaxed text-slate-700 sm:text-base dark:text-slate-400">
-              I would love to hear from you! Whether you have advice for a beginner, feedback on my projects, or an open
-              junior role, feel free to send me a message.
-            </p>
+      <!-- Let's connect! Section (textured background, centered) -->
+      <section id="contact" class="textured-section section-divider w-full py-20 sm:py-28 lg:py-32">
+        <div class="mx-auto flex w-full max-w-4xl flex-col items-center px-4 text-center sm:px-6 lg:px-10">
+          <h2 class="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl dark:text-white">
+            Let's connect!
+          </h2>
+          <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg lg:text-xl dark:text-slate-300/85">
+            I would love to hear from you! Whether you have advice for a beginner, feedback on my projects, or an open
+            junior role, feel free to reach out.
+          </p>
 
-            <!-- Email pill & social links -->
-            <div class="mt-6 flex flex-wrap items-center gap-4 text-sm">
-              <button
-                id="copy-email-btn"
-                type="button"
-                data-email="baylon.seanarcherbartolome@filamer.edu.ph"
-                class="inline-flex max-w-full cursor-pointer items-center gap-2 rounded-lg border border-blue-900/25 bg-[#e2e7ef] px-4 py-2.5 text-xs font-medium text-slate-800 transition hover:border-blue-600/50 sm:text-sm dark:border-sky-400/20 dark:bg-[#11192e] dark:text-slate-200 dark:hover:border-sky-400/45"
+          <!-- Centered Email Pill & Social Links -->
+          <div class="mt-9 flex w-full flex-col items-center gap-4">
+            <button
+              id="copy-email-btn"
+              type="button"
+              data-email="baylon.seanarcherbartolome@filamer.edu.ph"
+              class="inline-flex max-w-full cursor-pointer items-center justify-center gap-2.5 rounded-xl border border-blue-900/25 bg-[#e2e7ef] px-5 py-3 text-sm font-medium text-slate-800 shadow-xs transition hover:border-blue-600/50 hover:bg-[#eaeef5] sm:px-6 sm:py-3.5 sm:text-base dark:border-sky-400/25 dark:bg-[#11192e] dark:text-slate-100 dark:hover:border-sky-400/50 dark:hover:bg-[#16223d]"
+            >
+              <svg
+                class="h-5 w-5 shrink-0 text-blue-700 dark:text-sky-400"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
               >
-                <svg
-                  class="h-4 w-4 shrink-0 text-blue-700 dark:text-sky-400"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect width="20" height="16" x="2" y="4" rx="2" />
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span id="copy-email-label" class="truncate">baylon.seanarcherbartolome@filamer.edu.ph</span>
+            </button>
+
+            <div class="flex flex-wrap items-center justify-center gap-3.5">
+              <a
+                href="https://github.com/baylonseanarcherbartolome-alt"
+                target="_blank"
+                rel="noreferrer"
+                class="inline-flex items-center gap-2.5 rounded-xl border border-blue-900/25 bg-[#e2e7ef] px-5 py-3 text-sm font-medium text-slate-800 shadow-xs transition hover:border-blue-600/50 hover:bg-[#eaeef5] hover:text-blue-700 sm:px-6 sm:py-3.5 sm:text-base dark:border-sky-400/25 dark:bg-[#11192e] dark:text-slate-100 dark:hover:border-sky-400/50 dark:hover:bg-[#16223d] dark:hover:text-sky-300"
+              >
+                <svg class="h-5 w-5 shrink-0 text-blue-700 dark:text-sky-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
                 </svg>
-                <span id="copy-email-label" class="truncate">baylon.seanarcherbartolome@filamer.edu.ph</span>
-              </button>
+                <span>GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
 
-              <div class="flex flex-wrap items-center gap-3 text-sm">
-                <a
-                  href="https://github.com/baylonseanarcherbartolome-alt"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="inline-flex items-center gap-2 rounded-lg border border-blue-900/25 bg-[#e2e7ef] px-4 py-2.5 text-xs font-medium text-slate-800 transition hover:border-blue-600/50 hover:bg-[#eaeef5] hover:text-blue-700 sm:text-sm dark:border-sky-400/20 dark:bg-[#11192e] dark:text-slate-200 dark:hover:border-sky-400/45 dark:hover:bg-[#16223d] dark:hover:text-sky-300"
-                >
-                  <svg class="h-4 w-4 shrink-0 text-blue-700 dark:text-sky-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
-                  </svg>
-                  <span>GitHub</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
+              <a
+                href="https://www.linkedin.com/in/sean-archer-bartolome-baylon-3a8a50452"
+                target="_blank"
+                rel="noreferrer"
+                class="inline-flex items-center gap-2.5 rounded-xl border border-blue-900/25 bg-[#e2e7ef] px-5 py-3 text-sm font-medium text-slate-800 shadow-xs transition hover:border-blue-600/50 hover:bg-[#eaeef5] hover:text-blue-700 sm:px-6 sm:py-3.5 sm:text-base dark:border-sky-400/25 dark:bg-[#11192e] dark:text-slate-100 dark:hover:border-sky-400/50 dark:hover:bg-[#16223d] dark:hover:text-sky-300"
+              >
+                <svg class="h-5 w-5 shrink-0 text-blue-700 dark:text-sky-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21h-4V9Z" />
+                </svg>
+                <span>LinkedIn</span>
+                <span aria-hidden="true">↗</span>
+              </a>
 
-                <a
-                  href="https://www.linkedin.com/in/sean-archer-bartolome-baylon-3a8a50452"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="inline-flex items-center gap-2 rounded-lg border border-blue-900/25 bg-[#e2e7ef] px-4 py-2.5 text-xs font-medium text-slate-800 transition hover:border-blue-600/50 hover:bg-[#eaeef5] hover:text-blue-700 sm:text-sm dark:border-sky-400/20 dark:bg-[#11192e] dark:text-slate-200 dark:hover:border-sky-400/45 dark:hover:bg-[#16223d] dark:hover:text-sky-300"
-                >
-                  <svg class="h-4 w-4 shrink-0 text-blue-700 dark:text-sky-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21h-4V9Z" />
-                  </svg>
-                  <span>LinkedIn</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-
-                <a
-                  href="https://www.facebook.com/sean.arc04#"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="inline-flex items-center gap-2 rounded-lg border border-blue-900/25 bg-[#e2e7ef] px-4 py-2.5 text-xs font-medium text-slate-800 transition hover:border-blue-600/50 hover:bg-[#eaeef5] hover:text-blue-700 sm:text-sm dark:border-sky-400/20 dark:bg-[#11192e] dark:text-slate-200 dark:hover:border-sky-400/45 dark:hover:bg-[#16223d] dark:hover:text-sky-300"
-                >
-                  <svg class="h-4 w-4 shrink-0 text-blue-700 dark:text-sky-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M13.5 21.5v-8.3h2.8l.42-3.2h-3.22V7.96c0-.93.26-1.56 1.59-1.56h1.7V3.53A22.7 22.7 0 0 0 14.3 3.4c-2.46 0-4.14 1.5-4.14 4.26V10H7.4v3.2h2.76v8.3h3.34Z" />
-                  </svg>
-                  <span>Facebook</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
+              <a
+                href="https://www.facebook.com/sean.arc04#"
+                target="_blank"
+                rel="noreferrer"
+                class="inline-flex items-center gap-2.5 rounded-xl border border-blue-900/25 bg-[#e2e7ef] px-5 py-3 text-sm font-medium text-slate-800 shadow-xs transition hover:border-blue-600/50 hover:bg-[#eaeef5] hover:text-blue-700 sm:px-6 sm:py-3.5 sm:text-base dark:border-sky-400/25 dark:bg-[#11192e] dark:text-slate-100 dark:hover:border-sky-400/50 dark:hover:bg-[#16223d] dark:hover:text-sky-300"
+              >
+                <svg class="h-5 w-5 shrink-0 text-blue-700 dark:text-sky-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M13.5 21.5v-8.3h2.8l.42-3.2h-3.22V7.96c0-.93.26-1.56 1.59-1.56h1.7V3.53A22.7 22.7 0 0 0 14.3 3.4c-2.46 0-4.14 1.5-4.14 4.26V10H7.4v3.2h2.76v8.3h3.34Z" />
+                </svg>
+                <span>Facebook</span>
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
-
-          <!-- Right Contact Form Card -->
-          <form
-            id="contact-form"
-            class="w-full rounded-xl border border-blue-900/20 bg-[#e2e7ef] p-5 shadow-2xs sm:p-6 lg:col-span-7 lg:p-8 dark:border-sky-400/15 dark:bg-[#11192e]"
-          >
-            <div class="space-y-4 sm:space-y-5">
-              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div>
-                  <label for="name" class="block text-xs font-medium text-slate-800 sm:text-sm dark:text-slate-200">
-                    Your Name
-                  </label>
-                  <input
-                    id="name"
-                    name="name"
-                    type="text"
-                    required
-                    placeholder="e.g. Sarah"
-                    class="mt-1.5 w-full rounded-lg border border-slate-400/50 bg-[#d5dce6] px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-500 focus:border-blue-600 focus:outline-none dark:border-blue-400/20 dark:bg-[#0d1426] dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-sky-400"
-                  />
-                </div>
-
-                <div>
-                  <label for="email" class="block text-xs font-medium text-slate-800 sm:text-sm dark:text-slate-200">
-                    Your Email
-                  </label>
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    placeholder="sarah@example.com"
-                    class="mt-1.5 w-full rounded-lg border border-slate-400/50 bg-[#d5dce6] px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-500 focus:border-blue-600 focus:outline-none dark:border-blue-400/20 dark:bg-[#0d1426] dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-sky-400"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label for="message" class="block text-xs font-medium text-slate-800 sm:text-sm dark:text-slate-200">
-                  Message
-                </label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="4"
-                  required
-                  placeholder="Say hi or leave some feedback..."
-                  class="mt-1.5 w-full rounded-lg border border-slate-400/50 bg-[#d5dce6] px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-500 focus:border-blue-600 focus:outline-none dark:border-blue-400/20 dark:bg-[#0d1426] dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-sky-400"
-                ></textarea>
-              </div>
-
-              <div class="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center sm:justify-between">
-                <p id="form-status" class="hidden text-xs font-medium text-teal-800 sm:text-sm dark:text-teal-300"></p>
-                <button
-                  type="submit"
-                  class="inline-flex w-full cursor-pointer items-center justify-center rounded-lg bg-blue-700 px-6 py-2.5 text-sm font-semibold text-slate-100 shadow-sm shadow-blue-900/20 transition hover:bg-blue-600 sm:ml-auto sm:w-auto dark:bg-blue-500 dark:text-white dark:shadow-blue-500/25 dark:hover:bg-blue-400"
-                >
-                  Send Message
-                </button>
-              </div>
-            </div>
-          </form>
-        </div>
         </div>
       </section>
     </main>
